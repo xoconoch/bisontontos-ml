@@ -1,0 +1,5 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+tokenizers==0.20.3
+huggingface-hub==0.26.5
+numpy==2.1.3
